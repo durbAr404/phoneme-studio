@@ -4,7 +4,7 @@ import { join } from "node:path";
 
 const API_URL = process.env.API_URL ?? "http://localhost:8000";
 
-// The showcase pages (For Developers, admin and teacher demos) live in app/(showcase), which is
+// The showcase pages (Developers guide, admin and teacher demos) live in app/(showcase), which is
 // optional. Detect it here so links to it only appear when it's part of the build.
 const SHOWCASE = existsSync(join(process.cwd(), "app", "(showcase)"));
 

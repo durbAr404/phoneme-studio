@@ -17,7 +17,7 @@ const LINKS = [
   { href: "/library", label: "Word library" },
   { href: "/sounds", label: "Sound guide" },
   { href: "/about", label: "About" },
-  ...(SHOWCASE ? [{ href: "/developers", label: "For Developers" }] : []),
+  ...(SHOWCASE ? [{ href: "/developers", label: "Developers guide" }] : []),
 ];
 
 function CreateMenu({ active }: { active: boolean }) {

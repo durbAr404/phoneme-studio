@@ -25,14 +25,9 @@ Thumbs.db
 .vscode/
 .idea/
 
-# ---------------------------------------------------------------------------
-# Showcase: For Developers page, Admin Login, admin demo, teacher sign-in and
-# teacher demo. Kept off GitHub until reviewed. The site and API detect these
-# folders automatically, so the public site builds and runs without them.
-# To publish them later, delete this block and push.
-apps/web/app/(showcase)/
-apps/api/app/showcase/
-docs/showcase/
-# Builder for the in-Claude preview of the full site (needs the showcase folder)
+# --------------------------------------------------------------------------
+# Showcase (Developers guide, admin and teacher demos) is published.
+
+docs/showcase/READ.md
 apps/web/artifact/
 # ---------------------------------------------------------------------------

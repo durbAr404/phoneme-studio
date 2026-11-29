@@ -17,7 +17,7 @@ const PAGES: Result[] = [
   { label: "Sound guide", detail: "All 44 sounds", href: "/sounds", group: "Pages", icon: "page" },
   ...(SHOWCASE
     ? ([
-        { label: "For Developers", detail: "How it's built", href: "/developers", group: "Pages", icon: "page" },
+        { label: "Developers guide", detail: "How it's built", href: "/developers", group: "Pages", icon: "page" },
         { label: "Admin demo", detail: "Read-only dashboard", href: "/admin-login", group: "Pages", icon: "page" },
       ] as Result[])
     : []),
