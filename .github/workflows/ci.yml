@@ -19,7 +19,7 @@ jobs:
         options: --health-cmd pg_isready --health-interval 5s --health-retries 10
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: { python-version: "3.13", cache: pip }
       - run: pip install -r requirements.txt -r requirements-dev.txt
       - run: ruff check app tests && ruff format --check app tests
@@ -67,7 +67,7 @@ jobs:
       API_URL: http://localhost:8000
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: { python-version: "3.13", cache: pip }
       - uses: actions/setup-node@v4
         with:
